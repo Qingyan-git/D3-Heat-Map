@@ -1,0 +1,17 @@
+
+#title{
+    font-size:xx-large;
+}
+
+#subtitle{
+    font-size:x-large;
+}
+
+#tooltip {
+  pointer-events: none;
+  opacity: 0;
+}
+
+#tooltip-text{
+    font-size: small;
+}
